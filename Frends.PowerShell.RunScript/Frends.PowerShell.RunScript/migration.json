@@ -1,0 +1,22 @@
+[
+  {
+    "Task": "Frends.PowerShell.RunScript",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Rename the RunScriptInput and RunOptions parameter groups to Input and Options, preserving their existing values and the previous failure behavior.",
+        "Migration": [
+          { "Type": "Copy", "Source": "RunScriptInput.Parameters", "Target": "Input.Parameters" },
+          { "Type": "Copy", "Source": "RunScriptInput.ReadFromFile", "Target": "Input.ReadFromFile" },
+          { "Type": "Copy", "Source": "RunScriptInput.ScriptFilePath", "Target": "Input.ScriptFilePath" },
+          { "Type": "Copy", "Source": "RunScriptInput.Script", "Target": "Input.Script" },
+          { "Type": "Copy", "Source": "RunScriptInput.LogInformationStream", "Target": "Input.LogInformationStream" },
+          { "Type": "Copy", "Source": "RunOptions.PowerShellType", "Target": "Options.PowerShellType" },
+          { "Type": "Copy", "Source": "RunOptions.PathToCustomPowerShell", "Target": "Options.PathToCustomPowerShell" },
+          { "Type": "Copy", "Source": "RunOptions.ExecutionPolicy", "Target": "Options.ExecutionPolicy" },
+          { "Type": "Copy", "Source": "RunOptions.Session", "Target": "Options.Session" }
+        ]
+      }
+    ]
+  }
+]

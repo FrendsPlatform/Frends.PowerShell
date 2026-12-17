@@ -1,0 +1,20 @@
+[
+  {
+    "Task": "Frends.PowerShell.RunCommand",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Rename the RunCommandInput and RunOptions parameter groups to Input and Options, preserving their existing values and the previous failure behavior.",
+        "Migration": [
+          { "Type": "Copy", "Source": "RunCommandInput.Command", "Target": "Input.Command" },
+          { "Type": "Copy", "Source": "RunCommandInput.Parameters", "Target": "Input.Parameters" },
+          { "Type": "Copy", "Source": "RunCommandInput.LogInformationStream", "Target": "Input.LogInformationStream" },
+          { "Type": "Copy", "Source": "RunOptions.PowerShellType", "Target": "Options.PowerShellType" },
+          { "Type": "Copy", "Source": "RunOptions.PathToCustomPowerShell", "Target": "Options.PathToCustomPowerShell" },
+          { "Type": "Copy", "Source": "RunOptions.ExecutionPolicy", "Target": "Options.ExecutionPolicy" },
+          { "Type": "Copy", "Source": "RunOptions.Session", "Target": "Options.Session" }
+        ]
+      }
+    ]
+  }
+]
