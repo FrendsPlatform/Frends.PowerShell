@@ -1,6 +1,13 @@
 # Changelog
 
-## [2.0.0] - 2026-10-15
+## [2.1.0] - 2026-12-17
+### Important
+
+- This package adds migration file (migration.json) for automatic migration. At the time of writing, this Frends feature is not available and will be added in a future Frends release.
+
+## [2.0.0] - 2026-10-15 (UNLISTED, use 2.1.0)
+> This version has been unlisted from the official NuGet feed and is no longer available for new installations or upgrades.
+> Please use 2.1.0 instead. Existing 2.0.0 installations can remain as they are.
 ### Changed
 - **[Breaking Change]** The script output is now returned in the `Output` property of the Task result (previously `Result`).
 - **[Breaking Change]** The Task parameters are now named `Input` and `Options`, and the Task returns a `Result` object.
