@@ -4,9 +4,6 @@
 ### Important
 
 - This package adds migration file (migration.json) for automatic migration. At the time of writing, this Frends feature is not available and will be added in a future Frends release.
-### Changed
-
-- Added automatic migration for Task parameters from 1.x to 2.0.0.
 
 ## [2.0.0] - 2026-10-15 (UNLISTED, use 2.1.0)
 > This version has been unlisted from the official NuGet feed and is no longer available for new installations or upgrades.
